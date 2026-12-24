@@ -1,0 +1,3 @@
+add_lunch_combo omni_mdh15lm-user
+add_lunch_combo omni_mdh15lm-userdebug
+add_lunch_combo omni_mdh15lm-eng
